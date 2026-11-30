@@ -3033,6 +3033,8 @@
 	<item component="ComponentInfo{cn.atpchina.mobileapp/io.dcloud.PandoraEntry}" drawable="burgerking" />
 	<!--识典古籍-->
 	<item component="ComponentInfo{com.shidianguji.android/com.shidianguji.android.home.SplashActivity}" drawable="seekbooks" />
+	<!--LibreTorrent-->
+	<item component="ComponentInfo{org.proninyaroslav.libretorrent/org.proninyaroslav.libretorrent.MainActivity}" drawable="bittorrent_sync" />
 
 
 	<item component="ComponentInfo{com.oneplus.calendar/com.android.calendar.AllInOneActivity}" xml="calendar" />
