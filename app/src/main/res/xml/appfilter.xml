@@ -2581,6 +2581,8 @@
 	<item component="ComponentInfo{com.tencent.wework/com.tencent.wework.launch.LaunchSplashActivity}" drawable="wechat_work"/>
 	<item component="ComponentInfo{com.tencent.zb/com.tencent.zb.SplashActivity}" drawable="qqzc" />
 	<item component="ComponentInfo{com.termux/com.termux.app.TermuxActivity}" drawable="termux"/>
+	<!--Termux:Boot-->
+	<item component="ComponentInfo{com.termux.boot/com.termux.boot.BootActivity}" drawable="termux" />
 	<item component="ComponentInfo{com.theme.mumu.flat/com.afollestad.polar.ui.SplashScreen}" drawable="iflat" />
 	<item component="ComponentInfo{com.theotino.chinadaily/com.theotino.chinadaily.CdAt}" drawable="china_daily"/>
 	<item component="ComponentInfo{com.thetransitapp.droid/com.thetransitapp.droid.shared.activity.SplashActivity}" drawable="transit"/>

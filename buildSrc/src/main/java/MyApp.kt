@@ -2,6 +2,6 @@
 
 object MyApp {
     const val appId = "com.cashew.iconpack"
-    const val version = 289
-    const val versionName = "3.8.7"
+    const val version = 290
+    const val versionName = "3.8.8"
 }
